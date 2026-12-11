@@ -15,3 +15,6 @@ Pildoras informáticas
 https://youtube.com/playlist?list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS&si=BHOaj8tVs5SU3UNl
 
 regex101
+
+Manual de SolidCraft (piezas, uniones, vistas explosionadas y animaciones):
+[manual-solidcraft/README.md](manual-solidcraft/README.md)
