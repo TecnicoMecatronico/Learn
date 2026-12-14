@@ -7,10 +7,12 @@ Este manual explica cómo usar **MitCad** para:
 3. Hacer **animaciones** y guardarlas como vídeo.
 
 > **Aviso importante: este manual no tiene pantallazos y no está probado en el programa.**
-> MitCad es un programa de escritorio (no funciona en el navegador) y no pude instalarlo en el ordenador desde el que trabajo. Todo lo que pone aquí sale de dos fuentes oficiales, leídas el 14 de diciembre de 2026 en la versión **0.89.0**:
+> MitCad es un programa de escritorio (no funciona en el navegador) y todavía no he podido ejecutarlo en el ordenador desde el que trabajo. Todo lo que pone aquí sale de dos fuentes oficiales, leídas el 14 de diciembre de 2026 en la versión **0.89.0**:
 >
 > - La **guía de usuario oficial** (`docs/user-guide.md` del repositorio de MitCad).
 > - El **archivo de traducción al español** del propio programa (`mitcad_es.ts`), de donde saco los nombres de menús y botones en español.
+>
+> Este manual también está en PDF: [manual-mitcad.pdf](manual-mitcad.pdf).
 >
 > Los nombres en español pueden variar un poco en tu pantalla, porque una misma palabra inglesa a veces se traduce distinto según el sitio. Por eso pongo siempre el nombre en inglés entre paréntesis. Si no encuentras algo, pulsa la tecla `S` (buscador de comandos) y escribe su nombre.
 
@@ -392,7 +394,7 @@ La parte de SolidCraft está probada por mí; la de MitCad sale de su guía ofic
 
 ## 11. Lo que no está comprobado
 
-- **Nada de este manual está probado en el programa.** No pude instalar MitCad donde trabajo: su instalador está en una página de descargas a la que no tenía acceso, y compilarlo desde el código fuente exige horas y muchas dependencias.
+- **Nada de este manual está probado en el programa.** Descargué la versión de Linux, pero todavía no he podido ejecutarla donde trabajo.
 - **No hay pantallazos.** El repositorio oficial tampoco trae capturas de estas funciones que pudiera reutilizar.
 - **Los nombres en español** vienen del archivo de traducción del programa, no de verlos en pantalla. Alguno puede aparecer distinto.
 - **La posición exacta de los botones** dentro de cada panel no la conozco.

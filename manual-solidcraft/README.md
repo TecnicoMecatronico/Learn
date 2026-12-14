@@ -9,6 +9,8 @@ Este manual explica, paso a paso y con pantallazos reales, cómo usar **SolidCra
 5. Hacer una **animación** y guardarla como GIF.
 
 > **De dónde sale la información.** Todos los pantallazos los hice yo mismo el 11 de diciembre de 2026 con la versión **v0.61.0** de la aplicación web (<https://app.solidcraft.io/>), en español. Los pasos están probados en el programa y contrastados con la documentación oficial (<https://docs.solidcraft.io/>). Donde algo **no** lo he podido comprobar, lo digo claramente.
+>
+> Este manual también está en PDF: [manual-solidcraft.pdf](manual-solidcraft.pdf).
 
 ---
 
