@@ -1,0 +1,220 @@
+[
+ {
+  "cmd": "create_component",
+  "name": "Base"
+ },
+ {
+  "cmd": "add_feature",
+  "def": {
+   "type": "box",
+   "plane": "xy",
+   "corner": [
+    0,
+    0
+   ],
+   "length": 100,
+   "width": 60,
+   "height": 10,
+   "operation": "new_body"
+  }
+ },
+ {
+  "cmd": "activate_component",
+  "component": "Root"
+ },
+ {
+  "cmd": "create_component",
+  "name": "Carro",
+  "transform": {
+   "translation": [
+    130,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "cmd": "add_feature",
+  "def": {
+   "type": "box",
+   "plane": "xy",
+   "corner": [
+    0,
+    0
+   ],
+   "length": 20,
+   "width": 20,
+   "height": 15,
+   "operation": "new_body"
+  }
+ },
+ {
+  "cmd": "activate_component",
+  "component": "Root"
+ },
+ {
+  "cmd": "create_component",
+  "name": "Brazo",
+  "transform": {
+   "translation": [
+    130,
+    40,
+    0
+   ]
+  }
+ },
+ {
+  "cmd": "add_feature",
+  "def": {
+   "type": "box",
+   "plane": "xy",
+   "corner": [
+    0,
+    0
+   ],
+   "length": 50,
+   "width": 10,
+   "height": 6,
+   "operation": "new_body"
+  }
+ },
+ {
+  "cmd": "activate_component",
+  "component": "Root"
+ },
+ {
+  "cmd": "create_component",
+  "name": "Eje",
+  "transform": {
+   "translation": [
+    -30,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "cmd": "add_feature",
+  "def": {
+   "type": "cylinder",
+   "plane": "xy",
+   "center": [
+    0,
+    0
+   ],
+   "diameter": 8,
+   "height": 25,
+   "operation": "new_body"
+  }
+ },
+ {
+  "cmd": "activate_component",
+  "component": "Root"
+ },
+ {
+  "cmd": "ground_occurrence",
+  "occurrence": "Base:1"
+ },
+ {
+  "cmd": "add_joint",
+  "kind": "slider",
+  "slide_axis": "x",
+  "flip": true,
+  "position": {
+   "tx": 0
+  },
+  "a": {
+   "occurrence": "Carro:1",
+   "geometry": {
+    "body": "F2.b0",
+    "face": "F2:bottom"
+   }
+  },
+  "b": {
+   "occurrence": "Base:1",
+   "geometry": {
+    "body": "F1.b0",
+    "face": "F1:top"
+   },
+   "frame_override": {
+    "origin": [
+     35,
+     15,
+     10
+    ]
+   }
+  },
+  "limits": {
+   "tx": {
+    "min": -20,
+    "max": 20
+   }
+  }
+ },
+ {
+  "cmd": "add_joint",
+  "kind": "revolute",
+  "flip": true,
+  "a": {
+   "occurrence": "Brazo:1",
+   "geometry": {
+    "body": "F3.b0",
+    "face": "F3:bottom"
+   },
+   "frame_override": {
+    "origin": [
+     5,
+     5,
+     0
+    ]
+   }
+  },
+  "b": {
+   "occurrence": "Base:1",
+   "geometry": {
+    "body": "F1.b0",
+    "face": "F1:top"
+   },
+   "frame_override": {
+    "origin": [
+     80,
+     45,
+     10
+    ]
+   }
+  },
+  "limits": {
+   "rz": {
+    "min": "-90 deg",
+    "max": "90 deg",
+    "rest": "0 deg"
+   }
+  }
+ },
+ {
+  "cmd": "add_joint",
+  "kind": "rigid",
+  "flip": true,
+  "a": {
+   "occurrence": "Eje:1",
+   "geometry": {
+    "body": "F4.b0",
+    "face": "F4:bottom"
+   }
+  },
+  "b": {
+   "occurrence": "Base:1",
+   "geometry": {
+    "body": "F1.b0",
+    "face": "F1:top"
+   },
+   "frame_override": {
+    "origin": [
+     12,
+     48,
+     10
+    ]
+   }
+  }
+ }
+]
