@@ -18,3 +18,6 @@ regex101
 
 Manual de SolidCraft (piezas, uniones, vistas explosionadas y animaciones):
 [manual-solidcraft/README.md](manual-solidcraft/README.md)
+
+Manual de MitCad (vistas explosionadas y animaciones):
+[manual-mitcad/README.md](manual-mitcad/README.md)
